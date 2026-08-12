@@ -5,6 +5,14 @@ const medicalRecordSchema = new model.Schema({
         type: String,
         required: true
     },
+    Blood_Group: {
+        type: String,
+        required: true,
+        enum: ["O+", "O-", "A+", "A-", "B+", "B-", "AB+", "AB-"]
+    },
+    medical_history: {
+        type: String,
+    }
     
 }, {timestamps: true});
 
